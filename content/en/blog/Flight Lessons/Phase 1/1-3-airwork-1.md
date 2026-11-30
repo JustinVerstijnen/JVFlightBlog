@@ -5,7 +5,6 @@ slug: "1-3-airwork-1"
 categories:
   - Flight Lessons
 tags:
-- Review required
 description: >
   Preflight inspection, fuel calculations, basic aircraft forces, visual flying techniques, carburetor heat, and slow flight principles.
 weight: 3
@@ -40,46 +39,41 @@ I performed the check as follows:
    - Check fuel quantity from the gauges (**not fully trustworthy**)
    - Test flap movement from 0° to full 40°
    - Check lights and pitot heat (especially relevant at 10°C and below)
-
 2. **Tail**
    - Check elevator freedom and correct response to yoke movement
    - Remove tail tie‑downs (extra weight)
-
 3. **Right wing**
    - Check flap condition
    - Check aileron movement for freedom and correctness
-
 4. **Right wheel & fuel**
    - Check tire, brakes, and strut
    - Measure fuel manually using a dipstick
    - Check for water contamination in the fuel
-
 5. **Nose**
    - Check oil level (minimum 5 quarts, 6 for longer flights)
    - Check propeller condition and freedom
    - Check air inlets for contamination
    - Inspect static pressure port (used to measure altitude in hPa)
-
 6. **Left wheel & wing**
    - Same checks as right side
    - Drain fuel sump to check for dirt or water
    - Inspect front tire and brake
-
 7. **Pitot & stall warning**
    - Check pitot probe (indicated airspeed)
    - Check analog stall warning (testable using suction)
-
 8. **Left aileron & flap**
    - Verify free movement
    - Confirm correlation with yoke movement
 
-> **Aileron movement reminder**
->
-> - Steering left → left aileron up, right down  
-> - Steering right → right aileron up, left down  
->
-> - Wing going **up** produces more lift  
-> - Wing going **down** produces more drag
+{{% alert title="Aileron movement reminder" color="info" %}}
+During the lesson, I got the question what the ailerons did when moving the yoke. I could not answer this right away, so a little reminder here: <br>
+
+Steering left → left aileron up, right down <br>
+Steering right → right aileron up, left down  <br>
+
+Wing going up produces more lift <br>
+Wing going down produces more drag
+{{% /alert %}}
 
 ---
 
@@ -162,12 +156,12 @@ Usage:
 - **Take‑off & climb:** Carb heat OFF (cold)
 - **Cruise:** Carb heat ON
 
-Carburetor icing can occur even on warm days.  
-Ice formation is detected by a **rise in RPM** when carb heat is applied.
+Carburetor icing can occur even on warm days due to the venturi effect (lower pressure means faster freeze point).
+Ice formation is detected by a rise in RPM when carb heat is applied.
 
-> **Remember:**
->
-> **“No rise, no ice.”**
+{{% alert title="Remember" color="info" %}}
+“No rise, no ice.”
+{{% /alert %}}
 
 ---
 
