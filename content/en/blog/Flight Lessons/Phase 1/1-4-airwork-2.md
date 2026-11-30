@@ -5,9 +5,7 @@ slug: "1-4-airwork-2"
 categories:
   - Flight Lessons
 tags:
-- Review required
-description: >
-  Airwork lesson focusing on nose attitude, take-off speeds, throttle effects, gliding, trimming, and standard flight briefings.
+description: "Airwork lesson focusing on nose attitude, take-off speeds, throttle effects, gliding, trimming, and standard flight briefings."
 weight: 4
 ---
 
@@ -103,7 +101,9 @@ Although this feels counter‑intuitive, it mirrors the direction you would move
 
 We practiced creating standardized briefings following the principle:
 
-> **Say what you do, do what you say**
+{{% alert title="Important" color="info" %}}
+Say what you do, do what you say in aviation
+{{% /alert %}}
 
 ### Taxi Briefing
 
