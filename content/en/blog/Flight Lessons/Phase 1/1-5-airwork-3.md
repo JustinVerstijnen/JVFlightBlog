@@ -6,7 +6,6 @@ description: "In this lesson we performed several airwork exercises, preceded by
 categories:
   - Flight Lessons
 tags:
-- Review required
 weight: 5
 ---
 
@@ -49,12 +48,14 @@ When climbing or descending to a new altitude, we must do this efficiently and p
 
 ## Climbing (APT)
 
-> Important terminology- Altitude – Height above sea level (ft)- Attitude – Nose angle (pitch axis)
+{{% alert title="Important terminology" color="info" %}}
+Altitude: Height above sea level (ft)
+Attitude: Nose angle (pitch axis)
+{{% /alert %}}
 
 For a climb:
 
 - Use Vy (best rate of climb)
-
 	- Cessna 172: 75 knots
 - Use full throttle
 - Carburetor heat OFF (engine is already warm at high RPM)
@@ -66,15 +67,12 @@ For a climb:
 Climb technique:
 
 - From straight and level flight at 2000 ft:
-
 	- Increase nose attitude until 75 knots
 	- Apply full throttle
 	- Trim as needed to reduce control pressure
 - 50 ft before target altitude:
-
 	- Reduce nose attitude to slow the climb
 - At target altitude:
-
 	- Level off
 	- Accelerate to ~90–95 knots
 	- Set cruise RPM (~2300 RPM)
@@ -101,13 +99,10 @@ Descent procedure:
 Level‑off technique:
 
 - 100 ft before target altitude
-
 	- Carburetor heat OFF
 - 50 ft before target altitude
-
 	- Adjust pitch and power to level flight
 - Resume cruise:
-
 	- ~95 knots
 	- ~2300 RPM
 
@@ -154,7 +149,9 @@ They must be learned per aircraft type.
 
 [![Image](https://sajvwebsiteblobstorage.blob.core.windows.net/flightblog/flight-lesson-5-4506/jv-media-4506-c381dd5277f4.png)](https://sajvwebsiteblobstorage.blob.core.windows.net/flightblog/flight-lesson-5-4506/jv-media-4506-c381dd5277f4.png)
 
-> ImportantAlways learn memory items directly from the aircraft’s Quick Reference Handbook.  Procedures can differ between aircraft types and models.
+{{% alert title="Important" color="info" %}}
+Always learn memory items directly from the aircraft’s Quick Reference Handbook (QRH) for fast response. Procedures can differ between aircraft types and models.
+{{% /alert %}}
 
 ---
 
@@ -220,7 +217,6 @@ Items to brief:
 - Taxi speed and RPM
 - Expected turns
 - Instruments to check:
-
 	- Turn coordinator (ball & symbol)
 	- Gyro / magnetic compass
 	- Heading indicator
@@ -249,17 +245,14 @@ Brief:
 **Emergency scenarios:**
 
 - **Before 55 knots**
-
 	- Throttle idle
 	- Braking
 	- Inform ATC
 - **After 55 knots – non‑flyable**
-
 	- Forced landing ahead
 	- 30° left or right (wind‑dependent)
 	- Above 1000 ft: consider turn‑back
 - **After 55 knots – flyable**
-
 	- Stay in circuit at 700 ft
 	- Full‑stop landing
 	- Extra vigilance with gliders, parachuting or tow operations
@@ -280,7 +273,6 @@ Brief:
 - Circuit direction
 - Approach speed ( **65 knots** )
 - Go‑around procedure:
-
 	- Complete circuit
 	- Line up for another attempt
 
