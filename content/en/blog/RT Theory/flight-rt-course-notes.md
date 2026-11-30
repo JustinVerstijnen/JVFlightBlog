@@ -9,11 +9,13 @@ description: >
   This page contains the notes I wrote down while following the Radio-telephony VFR course.  I have completed the VFR Radio Telephony rating on November 14 in 2025.
 ---
 
-{{% alert title="Exam passed on November 14 2025." %}} For a live overview of my flight lessons, visit: <https://flighttools.justinverstijnen.nl/flightlessontracker>
+{{% alert title="Exam passed on November 14 2025." color="info" %}}
+For a live overview of my flight lessons, visit: [https://flighttools.justinverstijnen.nl/flightlessontracker](https://flighttools.justinverstijnen.nl/flightlessontracker)
 
 This page can contain a collection of personal notes, steps to remember, finished and unfinished content. Please excuse brevity.
 
-Do not use specific information given like fuel flow, landing/take-off distances for your flights. Always refer to the POH of your exact plane for flight preparation. My information is just for references that I used. {{% /alert %}}
+Do not use specific information given like fuel flow, landing/take-off distances for your flights. Always refer to the POH of your exact plane for flight preparation. My information is just for references that I used.
+{{% /alert %}}
 
 ---
 

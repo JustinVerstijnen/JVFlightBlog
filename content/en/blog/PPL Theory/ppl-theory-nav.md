@@ -9,7 +9,7 @@ description: >
   Navigation and Flight Planning is a very important part of preparing your flights and knowing where to go in the air. When a flight is not properly prepared you can get several different kind of issues. These are the most pilot-caused problems in the air:
 ---
 
-{{% alert title="Exam passed on December 14 2025." %}} For a live overview of my flight lessons, visit: <https://flighttools.justinverstijnen.nl/flightlessontracker>
+{{% alert title="Exam passed on December 14 2025." color="info" %}} For a live overview of my flight lessons, visit: <https://flighttools.justinverstijnen.nl/flightlessontracker>
 
 This page can contain a collection of personal notes, steps to remember, finished and unfinished content. Please excuse brevity.
 

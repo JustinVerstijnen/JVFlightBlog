@@ -10,7 +10,7 @@ description: >
   In aviation, we are mostly in environments of low air pressure. As we go further up in the air, the pressure goes down. This will have some effects on humans, where we could have hypoxia and barotrauma.
 ---
 
-{{% alert title="Exam passed on April 4 2026." %}} For a live overview of my flight lessons, visit: <https://flighttools.justinverstijnen.nl/flightlessontracker>
+{{% alert title="Exam passed on April 4 2026." color="info" %}} For a live overview of my flight lessons, visit: <https://flighttools.justinverstijnen.nl/flightlessontracker>
 
 This page can contain a collection of personal notes, steps to remember, finished and unfinished content. Please excuse brevity.
 

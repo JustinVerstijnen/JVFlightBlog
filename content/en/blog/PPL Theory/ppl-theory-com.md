@@ -9,7 +9,7 @@ description: >
   This page contains only some theoretical additions to this page: https://justinverstijnen.nl/flight-rt-course-notes/
 ---
 
-{{% alert title="Exam passed on January 26 2026." %}} For a live overview of my flight lessons, visit: <https://flighttools.justinverstijnen.nl/flightlessontracker>
+{{% alert title="Exam passed on January 26 2026." color="info" %}} For a live overview of my flight lessons, visit: <https://flighttools.justinverstijnen.nl/flightlessontracker>
 
 This page can contain a collection of personal notes, steps to remember, finished and unfinished content. Please excuse brevity.
 

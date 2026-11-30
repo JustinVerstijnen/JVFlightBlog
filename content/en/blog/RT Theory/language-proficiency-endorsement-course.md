@@ -8,7 +8,7 @@ tags:
 description: "Personal preparation notes for my LPE English assessment."
 ---
 
-{{% alert title="Info" color="info" %}}
+{{% alert title="LPE 5 scored on November 29 2026." color="info" %}}
 For a live overview of my flight lessons, visit: [https://flighttools.justinverstijnen.nl/flightlessontracker](https://flighttools.justinverstijnen.nl/flightlessontracker)
 
 This page can contain a collection of personal notes, steps to remember, finished and unfinished content. Please excuse brevity.
