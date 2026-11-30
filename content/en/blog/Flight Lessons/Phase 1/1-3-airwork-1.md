@@ -72,7 +72,9 @@ Steering left → left aileron up, right down <br>
 Steering right → right aileron up, left down  <br>
 
 Wing going up produces more lift <br>
-Wing going down produces more drag
+Wing going down produces more drag <br>
+
+Must know it by then but he, it was my third lesson.
 {{% /alert %}}
 
 ---
