@@ -369,10 +369,17 @@ In NOTAMs which I have already learned in the LAW theory course: https://flightb
 
 ---
 
-## Personal preparation checklist
+## The LPE assessment itself
 
-- Bring my passport on the assessment day
-- Bring the funds
+Today I got the LPE assessment. It was a rainy day so fun to be on the airfield. I first got 40 questions about radio transmissions made over the radio which were distorted on purpose to let you think of the actual words/sayings them selves. From these 40 questions I scored 38 right so thats a nice score.
+
+Then I got 10 questions about aircraft parts where I must give the correct names. These were all 10 correct and could name them almost instantly.
+
+After the aircraft parts I got 5 NOTAMs to read out loud including the abbreviations which I also did very good.
+
+The last test was 15 situations where I had to fully craft sentences like done in Module 3 and 4. Here I did well but as you have to craft sentences that are right in your non-native language you have to think. Writing down is simple, but being able to say it in max 15 secongs thinking time is not very easy, so I did good but not perfect.
+
+The instructor told me that this was worth a 5, and is the highest level most people get during the first assessment so I'm proud of this result. Now I can go on all the way till November 2032 :).
 
 {{< ads >}}
 
