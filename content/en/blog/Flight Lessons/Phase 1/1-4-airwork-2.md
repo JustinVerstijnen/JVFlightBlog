@@ -5,6 +5,7 @@ slug: "1-4-airwork-2"
 categories:
   - Flight Lessons
 tags:
+- Review required
 description: >
   Airwork lesson focusing on nose attitude, take-off speeds, throttle effects, gliding, trimming, and standard flight briefings.
 weight: 4

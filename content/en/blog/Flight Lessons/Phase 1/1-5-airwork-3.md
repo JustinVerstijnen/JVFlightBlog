@@ -5,7 +5,8 @@ slug: "1-5-airwork-3"
 description: "In this lesson we performed several airwork exercises, preceded by theory briefings."
 categories:
   - Flight Lessons
-tags: []
+tags:
+- Review required
 weight: 5
 ---
 

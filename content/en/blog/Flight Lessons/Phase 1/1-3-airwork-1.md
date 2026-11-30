@@ -5,6 +5,7 @@ slug: "1-3-airwork-1"
 categories:
   - Flight Lessons
 tags:
+- Review required
 description: >
   Preflight inspection, fuel calculations, basic aircraft forces, visual flying techniques, carburetor heat, and slow flight principles.
 weight: 3
