@@ -60,6 +60,20 @@ After landing and parking the plane, I was awarded some applause and congratulat
 
 ---
 
+## Interview
+
+After the first solo flight I got a sort of interview for a magazine of pilots.
+
+- Why did you start flying?
+	- Because I started out playing Microsoft Flight Simulator and always had an interest of planes, liking it to see them fly and to spot them
+- What do you want to do with it?
+	- I want my private pilot license and after that I want to take friends on trips here and there to gain some experience. If I still like it after various trips I want to make it my work if possible. I would like it to be a commercial pilot or be a flight instructor.
+- Did I see my first solo coming?
+	- Honestly, yes. Progression was good, the weather was fantastich for solo and my instructor wanted to do some circuits and it was the first time I even took dry clothes with me
+
+
+---
+
 ## Remarks Circuits
 
 The remarks of the circuits with instructor are:
